@@ -1,0 +1,14 @@
+{
+  "routes": [
+    {
+      "route": "build/static/*",
+      "headers": {
+        "cache-control": "public, max-age=31536000, immutable"
+      }
+    },
+    {
+      "route": "build/*",
+      "rewrite": "build/index.html"
+    }
+  ]
+}
